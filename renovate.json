@@ -69,6 +69,12 @@
       "enabled": false
     },
     {
+      "matchPackageNames": ["@tsconfig/node24"],
+      "matchDatasources": ["npm"],
+      "matchUpdateTypes": ["replacement"],
+      "enabled": false
+    },
+    {
       "extends": ["monorepo:octokit"],
       "matchDatasources": ["npm"],
       "matchUpdateTypes": ["major"],
