@@ -49137,7 +49137,7 @@ function octokit_getOctokit(token, options, ...additionalPlugins) {
 }
 
 ;// ./package.json
-const package_namespaceObject = /*#__PURE__*/JSON.parse('{"UU":"@amezin/container-registry-prune-action","rE":"0.4.6"}');
+const package_namespaceObject = /*#__PURE__*/JSON.parse('{"UU":"@amezin/container-registry-prune-action","rE":"0.4.7"}');
 ;// ./src/main.ts
 
 
